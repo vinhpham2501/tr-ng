@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: lightslategray;
+        }
+        
+        header {
+            background-color: #426ef4;
+            color: white;
+            padding: 20px 40px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #00684d;
+            padding: 10px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #ffcc00;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        
+        .news-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .news-item {
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        
+        .news-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .news-item img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+        
+        .news-content {
+            padding: 15px;
+        }
+        
+        .news-title {
+            font-size: 2.0em;
+            margin: 0 0 10px 0;
+            color: #333;
+        }
+        
+        .news-description {
+            font-size: 1.2em;
+            color: #555;
+            line-height: 1.8;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #426ef4;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1><i class="fas fa-school"></i> THPT Tăng Bạt Hổ - Tin Tức Hoạt Động</h1>
+    </header>
+    <div class="container">
+        <section class="news-section">
+            <div class="news-item">
+                <a href="khaigian.html" target="page">
+                    <img src="images/chaoco2.jpeg"> </a>
+                <div class="news-content">
+                    <h2 class="news-title"><i class="fas fa-bullhorn"></i> Lễ Khai Giảng Năm Học 2024-2025</h2>
+                    <p class="news-description"> Vào sáng ngày 05/09, hòa chung vào không khí tưng bừng, náo nhiệt của tuổi trẻ cả nước chào đón năm học mới, trường THPT Tăng Bạt Hổ đã long trọng tổ chức Lễ Khai giảng năm học 2024 -2025.
+                    </p>
+                </div>
+            </div>
+            <div class="news-item">
+                <a href="begian.html" target="page">
+                    <img src="images/khaigiang.jpeg"></a>
+                <div class="news-content">
+                    <h2 class="news-title"><i class="fas fa-certificate"></i> Lễ Bế Giảng Năm Học 2023-2024</h2>
+                    <p class="news-description">Sáng ngày 29 tháng 5 năm 2024, thầy và trò trường THPT Tăng Bạt Hổ trọng tổ chức Lễ Tuyên dương khen thưởng và Bế giảng năm học 2023-2024.
+                    </p>
+                </div>
+            </div>
+            <div class="news-item">
+                <a href="kiniem.html" target="page">
+                    <img src="images/kiniem.jpeg"></a>
+                <div class="news-content">
+                    <h2 class="news-title"><i class="fas fa-chalkboard-teacher"></i> Lễ Kỷ Niệm 41 Năm Ngày Nhà Giáo Việt Nam</h2>
+                    <p class="news-description">Sáng ngày 18.11.2023, trường THPT Tăng Bạt Hổ trọng tổ chức lễ kỉ niệm 41 năm ngày nhà giáo Việt Nam và đón cờ thi đua xuất sắc dẫn đầu toàn tỉnh.</p>
+                </div>
+            </div>
+            <div class="news-item">
+                <a href="daihoi.html" target="page">
+                    <img src="images/daihoi.jpg" alt="Tin Tức 4"></a>
+                <div class="news-content">
+                    <h2 class="news-title"><i class="fas fa-chalkboard-teacher"></i> ĐẠI HỘI CHI BỘ LẦN THỨ 25, NHIỆM KÌ 2020-2025</h2>
+                    <p class="news-description">Sáng ngày 25.01.2024, trường THPT Tăng Bạt Hổ trọng tổ chức đại hội cgi bộ lần thứ 25 và đón cờ thi đua xuất sắc dẫn đầu toàn tỉnh.</p>
+                </div>
+            </div>
+            <div class="news-item">
+                <a href="hoatdonghe.html" target="page">
+                    <img src="images/laodonghe.jpeg" alt="Tin Tức 5"></a>
+                <div class="news-content">
+                    <h2 class="news-title"><i class="fas fa-chalkboard-teacher"></i> HOẠT ĐỘNG HÈ ĐẦY MÀU SẮC NĂM 2024</h2>
+                    <p class="news-description"> trường THPT Tăng Bạt Hổ trọng tổ chức hoạt động hè đaafy vui vẻ, đầy màu sắc cho toàn thể học sinh tại trường .</p>
+                </div>
+            </div>
+            <div class="news-item">
+                <a href="theduc.html" target="page">
+                    <img src="images/thethao.jpg" alt="Tin Tức 6"></a>
+                <div class="news-content">
+                    <h2 class="news-title"><i class="fas fa-running"></i> Ngày Hội Thể Dục Thể Thao</h2>
+                    <p class="news-description">Ngày hội thể dục thể thao của trường THPT Tăng Bạt Hổ diễn ra thành công tốt đẹp với nhiều hoạt động sôi nổi và đầy hào hứng.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <p>THPT Tăng Bạt Hổ. Học, học nữa, học mãi.</p>
+        <p>---</p>
+
+
+
+        <p>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+
+        </p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Liên Hệ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: url(images/nen2.jpg) no-repeat center center/cover;
+        }
+        
+        .container {
+            display: flex;
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            overflow: hidden;
+            padding: 20px;
+        }
+        
+        .form-container {
+            flex: 2;
+            padding: 20px;
+        }
+        
+        .form-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #595bb8;
+            border-radius: 5px;
+        }
+        
+        .form-group textarea {
+            height: 80px;
+            resize: none;
+        }
+        
+        .send-button {
+            display: flex;
+            justify-content: flex-end;
+        }
+        
+        .send-button button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 18px;
+        }
+        
+        .send-button button:hover {
+            background: #0056b3;
+        }
+        
+        .contact-info {
+            flex: 1;
+            background: linear-gradient(to right, #6faff4, #00b4db);
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+        }
+        
+        .contact-info h2 {
+            margin-bottom: 10px;
+        }
+        
+        .contact-info p {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-info p i {
+            margin-right: 10px;
+        }
+        
+        .social-icons {
+            margin-top: 10px;
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 20px;
+            margin-right: 10px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-container">
+            <div class="form-group">
+                <input type="text" placeholder="Tên của bạn">
+                <input type="email" placeholder="Địa chỉ Email">
+            </div>
+            <div class="form-group">
+                <input type="text" placeholder="Số điện thoại">
+                <input type="text" placeholder="Tiêu đề">
+            </div>
+            <div class="form-group">
+                <textarea placeholder="Nội dung"></textarea>
+            </div>
+            <div class="send-button">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <div class="contact-info">
+            <h2>Thông tin liên hệ</h2>
+            <p><i class="fas fa-map-marker-alt"></i>94 Trần Phú, Phường Bồng Sơn, TX Hoài Nhơn, Bình Định</p>
+            <p><i class="fas fa-phone"></i> (+84) 256 3761337</p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:thpttangbatho@sgddt.binhdinh.gov.vn">thpttangbatho@sgddt.binhdinh.gov.vn</a></p>
+            <p><i class="fab fa-facebook"></i> fb.com/Trường THPT Tăng Bạt Hổ</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

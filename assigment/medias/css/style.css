@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    /* Hoặc max-width: 1200px nếu muốn giới hạn chiều rộng tối đa */
+    margin: 0 auto;
+    /* Căn giữa nếu sử dụng max-width */
+}
+
+.container .header {
+    background-image: url("../images/banner.png");
+    height: 235px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* Lấp đầy header bằng ảnh nền */
+    position: relative;
+}
+
+.container.header image {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    height: auto;
+    width: auto;
+}
+
+
+/* Menu */
+
+.menu {
+    min-height: 40px;
+    background-color: rgb(70, 70, 231);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.menu ul {
+    list-style: none;
+    background-color: rgb(70, 70, 231);
+    text-align: center;
+    border-radius: 5px;
+}
+
+.menu ul li {
+    display: inline-block;
+    position: relative;
+}
+
+.menu ul li a {
+    display: block;
+    text-decoration: none;
+    font-variant: small-caps;
+    font-size: 20px;
+    color: white;
+    padding: 0 10px;
+    line-height: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.menu ul li a:hover {
+    color: black;
+    background-color: burlywood;
+}
+
+.menu ul ul {
+    position: absolute;
+    display: none;
+    list-style: none;
+    width: 200px;
+    box-shadow: 0 0 2px gray;
+    background-color: rgb(70, 70, 231);
+    border-radius: 3px;
+    text-align: left;
+}
+
+.menu ul ul li {
+    display: block;
+}
+
+.menu ul ul a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-variant: small-caps;
+    padding: 0 10px;
+    line-height: 30px;
+}
+
+.menu ul ul a:hover {
+    color: black;
+    background-color: burlywood;
+}
+
+.menu ul li:hover ul {
+    display: block;
+}
+
+marquee {
+    line-height: 25px;
+    min-height: 25px;
+    z-index: -1;
+    pointer-events: none;
+    color: rgb(1, 24, 54);
+}
+
+.content {
+    width: 100%;
+    min-height: calc(100vh - 300px);
+    /* 275px là ước tính chiều cao header, menu, footer */
+    margin-bottom: 10px;
+    display: flex;
+    flex: 1;
+    /* Cho phép phần content chiếm không gian còn lại */
+}
+
+.content article {
+    width: 75%;
+    background-color: lightslategray;
+    min-height: 100%;
+    /* Đảm bảo article chiếm đầy chiều cao content */
+}
+
+.content article iframe[name=page] {
+    width: 100%;
+    height: 900px;
+    border: none;
+}
+
+.content aside {
+    width: 25%;
+    background-color: lightblue;
+    min-height: 100%;
+    /* Đảm bảo aside chiếm đầy chiều cao content */
+}
+
+.lichlv .widthR {
+    width: 100%;
+}
+
+.lichlv ul {
+    list-style: none;
+    text-align: center;
+}
+
+.lichlv ul a {
+    display: block;
+    background-image: url(..images/banner.png);
+    background-size: 15px;
+    background-position: 10px center;
+    background-repeat: no-repeat;
+    padding: 5px 40px;
+    text-decoration: none;
+    border: 2px solid #0074cc;
+    background-color: #e0f2f1;
+    border-radius: 10px;
+}
+
+.lichlv ul a:hover {
+    color: yellow;
+    text-shadow: 0 0 2px red;
+    background-image: url(../images/tich.jpg.png);
+    background-size: 15px;
+    background-position: 10px center;
+    background-repeat: no-repeat;
+}
+
+.widthR img {
+    width: 100%;
+    padding: 10px 0px;
+    height: 150px;
+}
+
+.widthR img:hover {
+    box-shadow: 0 5px 5px rgb(66, 22, 243);
+}
+
+footer {
+    text-align: center;
+    font-size: large;
+    background-color: lightgrey;
+    padding: 5px 0;
+}
+
+footer h3 {
+    padding: 15px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.footer-nav {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.footer-nav a {
+    display: inline-block;
+    margin: 0 10px;
+    text-decoration: none;
+    color: #010304;
+    font-size: 14px;
+}
+
+.footer-nav a:hover {
+    text-decoration: underline;
+}
